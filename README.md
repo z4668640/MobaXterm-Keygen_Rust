@@ -2,6 +2,8 @@
 
 A simple command-line tool to generate a `Custom.mxtpro` license file for MobaXterm, written in Rust.  
 
+This program was converted from the program created by the author Double Sine.  
+
 ## Features
 
 - Generate Professional license for MobaXterm
